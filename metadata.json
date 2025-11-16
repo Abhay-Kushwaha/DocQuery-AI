@@ -1,0 +1,5 @@
+
+{
+  "name": "PDF Chatbot with Gemini",
+  "description": "An interactive chatbot that allows users to upload a PDF document and ask questions about its content. The application leverages the Gemini API to provide intelligent, context-aware answers based solely on the text extracted from the PDF."
+}
